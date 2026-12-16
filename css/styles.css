@@ -1,0 +1,109 @@
+:root {
+  --crema: #FBF6F1;
+  --rosa: #E8B4BC;
+  --pino: #2F4A3C;
+  --cacao: #3B2A2E;
+
+  --fuente-titulos: 'Cormorant Garamond', serif;
+  --fuente-texto: 'Inter', sans-serif;
+}
+
+body {
+  background: var(--crema);
+  color: var(--cacao);
+  font-family: var(--fuente-texto);
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: var(--fuente-titulos);
+}
+
+.navbar-patisserie {
+  background: rgba(251, 246, 241, 0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(59, 42, 46, 0.08);
+}
+
+.navbar-brand { font-size: 1.6rem; font-weight: 600; color: var(--cacao); }
+.nav-link { color: var(--cacao); }
+.nav-link:hover { color: var(--pino); }
+
+.btn-pino {
+  background: var(--pino);
+  color: var(--crema);
+  border: none;
+  border-radius: 999px;
+  padding: 0.5rem 1.25rem;
+}
+.btn-pino:hover { background: #24392e; color: var(--crema); }
+
+.hero { padding: 5rem 0; }
+
+.etiqueta {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  color: var(--pino);
+}
+
+.titulo-hero {
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  line-height: 1;
+  font-weight: 600;
+}
+
+.hero-imagen {
+  aspect-ratio: 4 / 5;
+  border-radius: 1.5rem;
+  background: var(--rosa);
+}
+.seccion { padding: 4rem 0; scroll-margin-top: 80px; }
+
+.titulo-seccion {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.filtros { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; }
+
+.filtro {
+  background: transparent;
+  border: 1px solid rgba(59, 42, 46, 0.25);
+  color: var(--cacao);
+  border-radius: 999px;
+  padding: 0.4rem 1.1rem;
+}
+.filtro:hover { border-color: var(--pino); }
+.filtro.activo { background: var(--pino); border-color: var(--pino); color: var(--crema); }
+
+.tarjeta {
+  background: #fff;
+  border: 1px solid rgba(59, 42, 46, 0.08);
+  border-radius: 1.25rem;
+  padding: 0.75rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta-img { aspect-ratio: 4 / 3; border-radius: 0.9rem; margin-bottom: 0.75rem; }
+.tarjeta h3 { font-size: 1.35rem; font-weight: 600; margin: 0; }
+.descripcion { color: rgba(59, 42, 46, 0.7); font-size: 0.9rem; margin: 0.25rem 0 1rem; }
+
+.tarjeta-pie {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.precio { font-weight: 500; }
+
+.btn-agregar {
+  background: var(--rosa);
+  color: #4B1528;
+  border: none;
+  border-radius: 999px;
+  padding: 0.35rem 1rem;
+}
+.btn-agregar:hover { background: #dfa0aa; }
